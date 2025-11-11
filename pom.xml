@@ -27,6 +27,12 @@
           <version>4.13.2</version>
           <scope>test</scope>
       </dependency>
+      <!-- https://mvnrepository.com/artifact/org.sonarsource.scanner.maven/sonar-maven-plugin -->
+<!--      <dependency>-->
+<!--          <groupId>org.sonarsource.scanner.maven</groupId>-->
+<!--          <artifactId>sonar-maven-plugin</artifactId>-->
+<!--          <version>5.2.0.4988</version>-->
+<!--      </dependency>-->
   </dependencies>
 
     <build>
@@ -45,6 +51,11 @@
                     <!--                        <suiteXmlFile>testng.xml</suiteXmlFile>-->
                     <!--                    </suiteXmlFiles>-->
                 </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.sonarsource.scanner.maven</groupId>
+                <artifactId>sonar-maven-plugin</artifactId>
+                <version>5.2.0.4988</version>
             </plugin>
         </plugins>
     </build>
